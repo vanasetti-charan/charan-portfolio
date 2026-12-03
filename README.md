@@ -1,4 +1,4 @@
-# 🌐 Vanasetti Charan | Personal Portfolio
+# 🌐 Vanasetti Charan | Personal Portfolio 
 
 Welcome to my personal portfolio repository!
 
