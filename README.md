@@ -1,77 +1,93 @@
-# 🌐 Vanasetti Charan – Portfolio Website
+# 🌐 Vanasetti Charan | Personal Portfolio
 
-Welcome to my personal portfolio website!
+Welcome to my personal portfolio repository!
 
-This portfolio showcases my professional experience, technical skills, projects, and growing expertise in **Software & Web Technologies** and **Digital Accessibility**.
+I am **Vanasetti Charan**, a technology enthusiast focused on **Web Development, Python Programming, Software Development, and Digital Accessibility**.
 
-🔗 **Live Website:**  
-https://vanasetti-charan.github.io/charan-portfolio/
+This portfolio showcases my professional experience, technical skills, projects, and continuous learning journey.
 
----
-
-## 📌 About the Project
-
-This is a responsive personal portfolio website designed to present my professional background and technical journey in a clean and structured way.
-
-The portfolio highlights:
-
-- 💻 Software & Web Technologies
-- ♿ Digital Accessibility
-- 📄 PDF Accessibility
-- 🐍 Python development
-- 🌐 Web technologies
-- 🛠️ Technical projects
-- 📚 Continuous learning and professional growth
-
-The goal is to provide recruiters, hiring managers, and technology professionals with a clear overview of my skills, experience, and projects.
+🔗 **Live Portfolio:** [Visit My Portfolio](https://vanasetti-charan.github.io/charan-portfolio/)
 
 ---
 
-## 🚀 Features
+## 👨‍💻 About Me
 
-- 📱 Responsive design for desktop, tablet, and mobile
-- 🌙 Modern dark-themed user interface
-- 🧭 Smooth scrolling navigation
+I am interested in building practical technology solutions and developing my skills in software and web technologies.
+
+My professional experience includes e-commerce product mapping, quality control (QC), and team coordination. I also have previous experience in PDF Accessibility, with exposure to WCAG and PDF/UA standards.
+
+Alongside my professional experience, I continuously improve my technical skills through hands-on projects and practical learning.
+
+My areas of interest include:
+
+- Web Development
+- Python Programming
+- Software Development
+- Digital Accessibility
+- Quality Control and Analytical Thinking
+- Problem Solving
+
+---
+
+## 🚀 Portfolio Features
+
+- 📱 Fully responsive design
+- 🌙 Modern dark-themed interface
 - ✨ Interactive hero section
 - ⌨️ Dynamic typing animation
-- 💼 Professional experience section
-- 🛠️ Technical skills section
-- ♿ Accessibility-focused expertise section
-- 💻 Featured projects showcase
-- ❓ Quick Overview section with recruiter-friendly Q&A
+- 🧭 Smooth scrolling navigation
+- 👨‍💻 Professional experience section
+- 🛠️ Technical skills showcase
+- ♿ Digital accessibility expertise
+- 💻 Featured projects section
+- ❓ Recruiter-friendly quick overview
 - 📄 Resume access
 - 📬 Contact form integration
-- 🔗 LinkedIn, GitHub, Email, and HackerRank links
+- 🔗 Social and professional profile links
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies & Skills
 
-- **HTML5**
-- **CSS3**
-- **Bootstrap 5**
-- **JavaScript**
-- **Bootstrap Icons**
-- **Git**
-- **GitHub**
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript |
+| Frontend Development | HTML5, CSS3, Bootstrap 5 |
+| Database | SQL |
+| Development Tools | Git, GitHub |
+| Python Libraries | Pandas, PyPDF2, python-docx |
+| Accessibility | WCAG, PDF/UA, PDF Accessibility |
+| Professional Skills | Quality Control, Team Coordination, Analytical Thinking |
 
 ---
 
-## ♿ Accessibility Focus
+## 💼 Professional Experience
 
-As part of my professional growth in digital accessibility, I am developing practical knowledge in accessibility principles and standards.
+### E-commerce Product Mapping & Quality Control
 
-My current professional experience focuses on **PDF Accessibility**, while I am also expanding my knowledge into **Web Accessibility** and accessible web experiences.
+Experience in e-commerce product mapping, focusing on accurate product identification and comparison across online marketplaces.
 
-Areas of interest include:
+Key responsibilities and experience:
 
-- Digital Accessibility
-- PDF Accessibility
-- Web Accessibility
-- WCAG
-- PDF/UA
-- Semantic Structures
-- Accessible Web Experiences
+- Product mapping and catalog comparison.
+- Quality checking of product details and attributes.
+- Verifying brand, color, material, design, and size.
+- Identifying incorrect or mismatched product listings.
+- Maintaining mapping accuracy and quality standards.
+- Team coordination and workflow support.
+
+### Previous Experience: PDF Accessibility
+
+Professional experience in digital document accessibility, focusing on making PDF documents more accessible and usable.
+
+Areas of experience:
+
+- PDF Accessibility and remediation.
+- WCAG accessibility principles.
+- PDF/UA standards.
+- Semantic tagging and document structure.
+- Reading order and accessibility validation.
+- Adobe Acrobat Pro.
 
 ---
 
@@ -81,108 +97,118 @@ Areas of interest include:
 
 A Python-based application designed to automate the initial resume screening process.
 
-**Technologies:**
-- Python
-- Pandas
-- PyPDF2
-- python-docx
+**Technologies:** Python, Pandas, PyPDF2, python-docx.
 
-**Key functionality:**
-- Extracts content from PDF and DOCX resumes
-- Matches candidate skills against predefined requirements
-- Calculates matching scores
-- Supports shortlisting logic
-- Processes multiple resumes
+**Key Features:**
+- Extracts content from PDF and DOCX resumes.
+- Matches candidate skills against predefined requirements.
+- Calculates matching scores.
+- Supports candidate shortlisting.
+- Processes multiple resumes.
 
-🔗 **Repository:**  
-https://github.com/vanasetti-charan/resume-screener-python
+🔗 **Repository:** [Resume Screening System](https://github.com/vanasetti-charan/resume-screener-python)
 
----
+### 2. Zion Power Ministries Website
 
-### 2. Personal Portfolio Website
+A responsive website developed to provide an online presence for Zion Power Ministries.
 
-A responsive portfolio website developed to showcase my professional experience, technical skills, projects, and career interests.
+**Technologies:** HTML5, CSS3, JavaScript, Bootstrap.
 
-**Technologies:**
-- HTML5
-- CSS3
-- Bootstrap
-- JavaScript
+**Key Features:**
+- Responsive website layout.
+- Structured content sections.
+- Modern user interface.
+- Mobile-friendly design.
 
-🔗 **Live Website:**  
-https://vanasetti-charan.github.io/charan-portfolio/
+🔗 **Live Website:** [Zion Power Ministries](https://vanasetti-charan.github.io/zion-power-ministries-website/)
 
----
+### 3. Personal Portfolio Website
 
-### 3. Interactive CLI Quiz
+My personal portfolio website, designed to showcase my technical skills, professional experience, and development projects.
+
+**Technologies:** HTML5, CSS3, Bootstrap 5, JavaScript.
+
+**Key Features:**
+- Responsive design.
+- Interactive elements.
+- Dynamic typing animation.
+- Professional project showcase.
+- Contact form integration.
+
+🔗 **Live Website:** [Charan's Portfolio](https://vanasetti-charan.github.io/charan-portfolio/)
+
+### 4. Interactive CLI Quiz Application
 
 A Python-based command-line quiz application demonstrating programming fundamentals and structured application development.
 
-**Technologies:**
-- Python
-- Object-Oriented Programming
-- Exception Handling
-- Modular Programming
+**Technologies:** Python, Object-Oriented Programming, Exception Handling, Modular Programming.
 
-🔗 **Repository:**  
-https://github.com/vanasetti-charan/Python-Projects
+**Key Features:**
+- Interactive question-and-answer functionality.
+- Score calculation.
+- Structured program flow.
+- Exception handling.
+
+🔗 **Repository:** [Python Projects](https://github.com/vanasetti-charan/Python-Projects)
+
+### 5. SmartBus Vizag – Live Bus Tracking Website
+
+An ongoing project aimed at making public transportation information more accessible and easier to understand for people in Visakhapatnam.
+
+**Planned Technologies:** HTML, CSS, JavaScript, Python (Flask), SQL, Leaflet.
+
+**Planned Features:**
+- Search buses by bus number.
+- View bus routes and locations.
+- Find upcoming buses.
+- Interactive route maps.
+- Telugu and English language support.
+- Voice assistance and accessibility-friendly interface.
+
+**Status:** In Development.
 
 ---
 
-## 📂 Project Structure
+## ♿ Digital Accessibility
 
-```text
-charan-portfolio/
-│
-├── index.html
-│
-├── certificates/
-│   ├── Vanasetti_Charan-resume.pdf
-│
-└── README.md
-```
+I have previous professional experience in PDF Accessibility and an ongoing interest in creating inclusive digital experiences.
 
-## 🎯 Purpose
+Areas of interest:
 
-This portfolio represents my ongoing professional journey across software development, web technologies, and digital accessibility.
+- WCAG
+- PDF/UA
+- PDF Accessibility
+- Web Accessibility
+- Semantic HTML
+- Accessible User Interfaces
 
-I continuously strengthen my technical skills through hands-on projects, professional experience, and practical learning.
+---
 
-My goal is to contribute to meaningful technology solutions while continuing to grow professionally and technically.
+## 🎯 Career Goals
 
-## 📈 Current Professional Focus
+My goal is to grow as a **Web Developer and Python Developer**, building practical applications and improving my software development capabilities.
 
-PDF Accessibility Specialist
+I am particularly interested in:
 
-ZorvinTech Private Limited
+- Frontend Web Development.
+- Python-based application development.
+- Backend development.
+- Database integration.
+- Building accessible and user-friendly applications.
 
-Currently working in PDF Accessibility while expanding my practical knowledge of Web Accessibility, WCAG, and accessible web experiences.
+I believe in continuous learning, practical implementation, and improving through real-world projects.
 
-Alongside accessibility, I continue developing my skills in:
+---
 
-Python
-SQL
-HTML
-CSS
-JavaScript
-Bootstrap
-Software Development
-Technical Problem Solving
-📬 Connect With Me
+## 📬 Connect With Me
 
-🔗 LinkedIn:
-https://www.linkedin.com/in/vanasetti-charan/
+- 🔗 **LinkedIn:** [linkedin.com/in/vanasetti-charan](https://www.linkedin.com/in/vanasetti-charan/)
+- 💻 **GitHub:** [github.com/vanasetti-charan](https://github.com/vanasetti-charan)
+- 📧 **Email:** vanasetticharan@gmail.com
+- 🌐 **Portfolio:** [vanasetti-charan.github.io/charan-portfolio](https://vanasetti-charan.github.io/charan-portfolio/)
 
-💻 GitHub:
-https://github.com/vanasetti-charan
+---
 
-📧 Email:
-vanasetticharan@gmail.com
+⭐ **Thank you for visiting my portfolio repository!**
 
-🌐 Portfolio:
-https://vanasetti-charan.github.io/charan-portfolio/
-
-⭐ Thank you for visiting my portfolio repository!
-
-Feel free to explore my projects and connect with me.
-
+Feel free to explore my projects, review my work, and connect with me.
