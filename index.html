@@ -13,6 +13,7 @@
 
     <meta name="author" content="Vanasetti Charan">
     <meta name="theme-color" content="#090d14">
+    <meta name="color-scheme" content="dark">
 
     <title>Vanasetti Charan | Web Developer & Python</title>
 
@@ -21,8 +22,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
+        rel="preload"
+        as="style"
         href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+
+    <!-- Reduce connection setup time for the CSS and JavaScript CDN -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 
     <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
@@ -260,7 +271,7 @@
             letter-spacing: .3em;
             text-transform: uppercase;
             margin-bottom: 28px;
-            animation: heroFade .9s ease both;
+            /* Keep above-the-fold text visible immediately for better LCP. */
         }
 
         .hero-name {
@@ -272,7 +283,7 @@
             letter-spacing: -.045em;
             margin: 0 0 25px;
             color: #f5f5f5;
-            animation: heroName 1.1s cubic-bezier(.2, .8, .2, 1) both;
+            /* No entrance animation: the main heading is visible on first paint. */
         }
 
         .hero-name span {
@@ -404,32 +415,6 @@
         @keyframes blink {
             50% {
                 opacity: 0;
-            }
-        }
-
-        @keyframes heroFade {
-            from {
-                opacity: 0;
-                filter: blur(8px);
-                transform: translateY(14px);
-            }
-
-            to {
-                opacity: 1;
-                filter: blur(0);
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes heroName {
-            from {
-                opacity: 0;
-                transform: translateY(42px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
             }
         }
 
@@ -1127,10 +1112,6 @@
         ========================== -->
 
         <section id="hero">
-
-            <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="none" aria-hidden="true"
-                tabindex="-1">
-            </video>
 
             <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -1893,9 +1874,7 @@
          SCRIPTS
     ========================== -->
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
 
     <script>
         (() => {
@@ -2008,65 +1987,12 @@
 
             });
 
-            /* =========================
-               HERO BACKGROUND VIDEO
-            ========================== */
-
-            const video = document.getElementById("heroVideo");
-
-            const streamUrl =
-                "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
-
-            if (video && !reduceMotion) {
-
-                const startVideo = () => {
-
-                    if (window.Hls && Hls.isSupported()) {
-
-                        const hls = new Hls({
-                            enableWorker: true,
-                            lowLatencyMode: false
-                        });
-
-                        hls.loadSource(streamUrl);
-
-                        hls.attachMedia(video);
-
-                        hls.on(
-                            Hls.Events.MANIFEST_PARSED,
-                            () => video.play().catch(() => { })
-                        );
-
-                    } else if (
-                        video.canPlayType("application/vnd.apple.mpegurl")
-                    ) {
-
-                        video.src = streamUrl;
-
-                        video.addEventListener(
-                            "loadedmetadata",
-                            () => video.play().catch(() => { }),
-                            { once: true }
-                        );
-
-                    }
-
-                };
-
-                if ("requestIdleCallback" in window) {
-
-                    window.requestIdleCallback(
-                        startVideo,
-                        { timeout: 2500 }
-                    );
-
-                } else {
-
-                    window.setTimeout(startVideo, 1200);
-
-                }
-
-            }
+            /*
+             * The decorative HLS background video was removed.
+             * It required an external player library and a streaming manifest,
+             * neither of which is necessary to display the portfolio content.
+             * The CSS hero background keeps the visual design lightweight.
+             */
 
 
             /* =========================
